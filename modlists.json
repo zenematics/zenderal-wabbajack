@@ -22,24 +22,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/zenematics/zenderal-wabbajack/main/zenderal.jpg",
       "readme": "https://github.com/zenematics/zenderal-wabbajack#readme",
-      "download": "https://authored-files.wabbajack.org/Zenderal.wabbajack_1101981f-e824-4d76-9038-2a3e211074fb",
+      "download": "https://authored-files.wabbajack.org/Zenderal.wabbajack_da622d7b-5888-4ee2-bb5b-4d0bab616862",
       "machineURL": "Zenderal",
       "discordURL": "",
       "websiteURL": "https://zenematics.com",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "gWuWAcjLGxk=",
-      "Size": 706539179,
+      "Hash": "ODTsb94pa30=",
+      "Size": 706536287,
       "NumberOfArchives": 1125,
-      "SizeOfArchives": 150778206575,
+      "SizeOfArchives": 150778222810,
       "NumberOfInstalledFiles": 145732,
-      "SizeOfInstalledFiles": 208089189783,
-      "TotalSize": 358867396358
+      "SizeOfInstalledFiles": 208089226195,
+      "TotalSize": 358867449005
     },
-    "version": "0.9.9.6",
+    "version": "0.9.9.7",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-07T01:50:11.4914005Z",
+    "dateUpdated": "2026-12-07T14:59:46.6045325Z",
     "repositoryName": ""
   }
 ]
